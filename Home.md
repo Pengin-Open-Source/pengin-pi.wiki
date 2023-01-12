@@ -27,7 +27,9 @@ Information on how to get involved with the project, such as links to the projec
 
 ## Contacts
 
-Information on how to contact the project's maintainers or contributors, including links to their profiles or email addresses.
+* Project lead: @Stuart909
+* Owning organization: Tobu Pengin
+* Organization email: support@tobupengin.com
 
 ## FAQ
 
