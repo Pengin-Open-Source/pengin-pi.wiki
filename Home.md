@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [Introduction](#introduction)
-- [Getting Started](#getting-started)
+- [Getting Started](Getting-Started)
 - [Documentation](#documentation)
 - [Examples](#examples)
 - [Community](#community)
