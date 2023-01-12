@@ -8,7 +8,6 @@
 - [Contacts](#contacts)
 - [FAQ](#faq)
 - [Troubleshooting](#troubleshooting)
-- [Release Notes](#release-notes)
 - [Future Roadmap](#future-roadmap)
 
 ## Introduction
@@ -38,10 +37,6 @@ A list of frequently asked questions and answers.
 ## Troubleshooting
 
 Tips and solutions for common problems or errors.
-
-## Release Notes
-
-Information on new features, bug fixes, and other changes in each release of the project.
 
 ## Future Roadmap
 
