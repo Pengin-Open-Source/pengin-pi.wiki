@@ -21,7 +21,9 @@ Links to detailed documentation on specific topics, such as how to use the proje
 
 ## Examples
 
-Examples of how to use the project, including code snippets and screenshots.
+Examples of how to use the project:
+* [Tobu Pengin](https://www.tobupengin.com)
+* [Pengin Open Source](https://www.penginopensource.org)
 
 ## Community
 
