@@ -15,10 +15,6 @@
 
 A brief overview of the purpose and goals of the project, as well as a summary of the key features and technologies used.
 
-## Getting Started
-
-A step-by-step guide on how to set up and run the project, including any necessary dependencies or prerequisites.
-
 ## Documentation
 
 Links to detailed documentation on specific topics, such as how to use the project's API or how to contribute to the project.
