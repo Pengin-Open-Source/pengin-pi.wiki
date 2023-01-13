@@ -1,7 +1,7 @@
 # Documentation Contents
 
 - [Introduction](#introduction)
-- [Introduction](#documentation)
+- [Documentation](#documentation)
 - [Getting Started](Getting-Started)
 - [Troubleshooting](Troubleshooting)
 - [Future Roadmap](Roadmap)
