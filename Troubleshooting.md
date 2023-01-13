@@ -1,1 +1,3 @@
-##Troubleshooting
+- [Common Issues](#common)
+
+## Common
