@@ -1,7 +1,16 @@
+- [Installation](#installation)
 - [Environment](#environment)
 - [Dependencies](#dependencies)
-- [Installation](#installation)
 - [Configuration](#configuration)
+
+## Installation
+Decide which folder you want to install the pengin-pi project folder and CD into it:
+`$ cd <your_path>`
+
+NOTE: the next procedure will download the pengin-pi folder in your current directory.
+
+Clone the pengin-pi source:
+`$ git clone https://github.com/Pengin-Open-Source/pengin-pi.git`
 
 ## Environment
 CD to your project directory:
@@ -17,8 +26,7 @@ Activate your source:
 ### Install the dependencies:
 `(venv)$ pip install -r requirements.txt`
 
-
-</div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Source Code Pro',monospace;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.</span></p>
+NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.
 
 | Package Name | Description |
 | ------------ | ----------- |
@@ -40,6 +48,6 @@ Activate your source:
 | boto3 | AWS resource API for python |
 | python-dotenv | Reads key-value pairs from a .env file and can set them as environment variables. |
 
-## Installation
+
 
 ## Configuration
