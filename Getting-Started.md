@@ -52,5 +52,24 @@ NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.
 
 
 ## Configuration
+### Get your API Keys and secrets and provide them in the .env file:
+
+`'S3_BUCKET' = "{{S3_BUCKET_NAME}}"`
+`'S3_KEY' = "{{AWS_ACCESS_KEY}}"`
+`'S3_SECRET' = "{{AWS_ACCESS_SECRET}}"`
+`'S3_LOCATION' = 'http://{{BUCKET_NAME}}.s3.amazonaws.com/'`
+`'SQLALCHEMY_DATABASE_URI' = 'mysql://devtest:get_passwd_from_manager@get_host_from_manager/dev_test'`
+`'S3_BUCKET' = "get_bucket_from_manager"`
+`'S3_KEY' = "get_key_from_manager"`
+`'S3_SECRET' = "get_secret_from_manager"`
+`'S3_LOCATION' = 'get_location_from_manager'`
+`'SES_SENDER' = 'get_email_from_manager'`
+`'SES_SENDER_NAME' = 'get_sender_from_manager'`
+`'SES_USERNAME_SMTP' = 'get_username_from_manager'`
+`'SES_PASSWORD_SMTP' = 'get_passswd_from_manager'`
+`'SES_HOST' = 'get_host_from_manager'`
+`'URL' = '127.0.0.1:5000'`
+`'SITE_KEY' = 'get_site_key_from_manager' #google recaptcha`
+`'SECRET_KEY' = 'get_secret_key_from_manager' #google recaptcha`
 
 ## Build
