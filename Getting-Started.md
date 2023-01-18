@@ -1,10 +1,20 @@
+- [Environment](#environment)
 - [Dependencies](#dependencies)
 - [Installation](#installation)
 - [Configuration](#configuration)
 
+## Environment
+CD to your project directory:
+`$ cd <project path>`
+
+Create the venv with Python version 3.11.1:
+`$ python -m venv venv`
+
+Activate your source:
+`$ source venv/bin/activate`
 
 ## Dependencies
-### Install the dependencies
+### Install the dependencies:
 `(venv)$ pip install -r requirements.txt`
 
 
