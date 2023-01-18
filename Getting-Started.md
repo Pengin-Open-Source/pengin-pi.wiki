@@ -14,7 +14,7 @@ Clone the pengin-pi source:
 
 ## Environment
 CD to your project directory:
-`$ cd <project path>`
+`$ cd <your_path>/pengin-pi`
 
 Create the venv with Python version 3.11.1:
 `$ python -m venv venv`
