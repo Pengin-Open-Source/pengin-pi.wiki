@@ -78,3 +78,16 @@ NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.
 'SECRET_KEY' = 'get_secret_key' #google recaptcha
 ```
 ## Build
+### Docker Build
+`$ docker image build -t pengin-pi .`
+
+NOTE: This assumes your working directory is in the project folder for pengin-pi
+
+### Docker run
+Two methods of running the container locally:
+
+1. `$ docker run -p 5000:5000 -d pengin-pi:latest`
+2. Run it in vscode:
+![image](https://user-images.githubusercontent.com/58710710/213103482-8d9691c8-71b6-4362-b326-760557e1d559.png)
+
+
