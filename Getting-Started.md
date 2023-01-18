@@ -2,6 +2,7 @@
 - [Environment](#environment)
 - [Dependencies](#dependencies)
 - [Configuration](#configuration)
+- [Build Image](#build)
 
 ## Installation
 ### Decide which folder you want to install the pengin-pi:
@@ -51,3 +52,5 @@ NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.
 
 
 ## Configuration
+
+## Build Image
