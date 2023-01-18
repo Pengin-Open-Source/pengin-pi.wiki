@@ -9,6 +9,8 @@
 
 ## Packages
 
+### Python 3.11.1
+
 ### Docker
 
 ### Nginx
