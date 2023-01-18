@@ -56,9 +56,9 @@ NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.
 ### Get your API Keys and secrets and provide them in the .env file:
 ```
 #S3
-'S3_BUCKET' = "{{S3_BUCKET_NAME}}"
-'S3_KEY' = "{{AWS_ACCESS_KEY}}"
-'S3_SECRET' = "{{AWS_ACCESS_SECRET}}"
+'S3_BUCKET' = "S3_BUCKET_NAME"
+'S3_KEY' = "AWS_ACCESS_KEY"
+'S3_SECRET' = "AWS_ACCESS_SECRET"
 'S3_LOCATION' = 'http://{{BUCKET_NAME}}.s3.amazonaws.com/'
 
 #SQL
