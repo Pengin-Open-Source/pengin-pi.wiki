@@ -3,6 +3,7 @@
 - [Dependencies](#dependencies)
 - [Configuration](#configuration)
 - [Build Image](#build)
+- [Deploy](#deploy)
 
 ## Installation
 ### Decide which folder you want to install the pengin-pi:
@@ -92,3 +93,70 @@ Two methods of running the container locally:
 ![image](https://user-images.githubusercontent.com/58710710/213103482-8d9691c8-71b6-4362-b326-760557e1d559.png)
 
 
+## Deploy
+### Lightsail
+In this wiki, we currently only support Lightsail deployments.  The docker container should be able to deploy in any environment that can run docker containers.
+
+### Install lightsailctl:
+https://lightsail.aws.amazon.com/ls/docs/en_us/articles/amazon-lightsail-install-software
+
+### Get container data:
+`$ aws lightsail --region your-region --profile your-profile get-container-services`
+
+### Push Docker Image
+NOTE: This assumes your ~/.aws/credentials file has a [your-profile] entry with the correct credential for lightsail saved.
+
+`$ aws lightsail push-container-image --region your-region --profile your-profile ---service-name your-service-name --image pengin-pi:latest --label pengin-pi-yourlabel`
+Write down the final container image name.  It should be pengin-pi-yourlabel.X, where X is the latest number in the image list.
+
+### Get container images
+In the event you lost track of your image name:
+
+`$ aws lightsail get-container-images --region your-region --profile your-profile --service-name your-service-name`
+
+### Deploy the container
+Complete the following steps to create deployment and public endpoint configuration JSON files, and then deploy your container image to your container service.
+
+Create a new file, containers.json. Edit the file and add the following. Replace the X in :your-service-name.pengin-pi–yourlabel.X with the numeric value from the previous step. Save the file.
+
+```
+{
+    "your-servicename": {
+        "image": ":your-servicename.pengin-pi-yourlabel.X",
+        "ports": {
+            "5000": "HTTP"
+        }
+    }
+}
+```
+
+The containers.json file describes the settings of the containers that will be launched on the container service. In this instance, the containers.json file describes the flask container, the image it will use and the port it will expose.
+Create a new file, public-endpoint.json. Edit the file and add the following. Save the file.
+
+
+```
+{
+    "containerName": "your-containername",
+    "containerPort": 5000
+}
+
+```
+
+The public-endpoint.json file describes the settings of the public endpoint for the container service. In this instance, the public-endpoint.json file indicates the flask container will expose port 5000. Public endpoint settings are only required for services that require public access.
+
+After creating containers.json and public-endpoint.json files, your project directory should look like this:
+
+![image](https://user-images.githubusercontent.com/58710710/213105438-717ce851-170a-422c-b5ed-2d1859791fb9.png)
+
+
+Deploy the container to the container service with the AWS CLI using the [create-container-service-deployment](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lightsail/create-container-service-deployment.html) command.
+
+```
+aws lightsail create-container-service-deployment --service-name your-servicename\
+--containers file://containers.json\
+--public-endpoint file://public-endpoint.json
+```
+
+Use the [get-container-services](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lightsail/get-container-services.html) command to monitor the state of the container until it changes to RUNNING.
+
+`aws lightsail get-container-services --service-name your-servicename`
