@@ -1,7 +1,8 @@
 # Documentation Contents
 
 - [Introduction](#introduction)
-- [Packages](#Packages)
+- [Packages](#packages)
+- [Supported Platforms](#platforms)
 
 
 
@@ -19,5 +20,11 @@
 
 ### SQLAlchemy
 
+## Platforms
 
+### Linux
+
+### AWS
+
+### Docker Container Services
 
