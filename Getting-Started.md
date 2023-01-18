@@ -4,22 +4,22 @@
 - [Configuration](#configuration)
 
 ## Installation
-Decide which folder you want to install the pengin-pi project folder and CD into it:
+### Decide which folder you want to install the pengin-pi:
 `$ cd <your_path>`
 
 NOTE: the next procedure will download the pengin-pi folder in your current directory.
 
-Clone the pengin-pi source:
+### Clone the pengin-pi source:
 `$ git clone https://github.com/Pengin-Open-Source/pengin-pi.git`
 
 ## Environment
-CD to your project directory:
+### CD to your project directory:
 `$ cd <your_path>/pengin-pi`
 
-Create the venv with Python version 3.11.1:
+### Create the venv with Python version 3.11.1:
 `$ python -m venv venv`
 
-Activate your source:
+### Activate your source:
 `$ source venv/bin/activate`
 
 ## Dependencies
