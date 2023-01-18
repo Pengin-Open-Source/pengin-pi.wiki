@@ -152,11 +152,11 @@ After creating containers.json and public-endpoint.json files, your project dire
 Deploy the container to the container service with the AWS CLI using the [create-container-service-deployment](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lightsail/create-container-service-deployment.html) command.
 
 ```
-aws lightsail create-container-service-deployment --service-name your-servicename\
+$ aws lightsail create-container-service-deployment --service-name your-servicename\
 --containers file://containers.json\
 --public-endpoint file://public-endpoint.json
 ```
 
 Use the [get-container-services](https://awscli.amazonaws.com/v2/documentation/api/latest/reference/lightsail/get-container-services.html) command to monitor the state of the container until it changes to RUNNING.
 
-`aws lightsail get-container-services --service-name your-servicename`
+`$ aws lightsail get-container-services --service-name your-servicename`
