@@ -4,11 +4,8 @@
 
 
 ## Dependencies
-###Install the dependencies
-<div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-804bcc95-7fff-bfb3-05de-d1906eb1c333">
-
-(venv)$ pip install -r requirements.txt
---
+### Install the dependencies
+`(venv)$ pip install -r requirements.txt`
 
 
 </div><p dir="ltr" style="line-height:1.38;margin-top:0pt;margin-bottom:0pt;"><span style="font-size:11pt;font-family:'Source Code Pro',monospace;color:#000000;background-color:#ffffff;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;white-space:pre-wrap;">NOTE: The pip version must belong to python 3.11.1.&nbsp; Check your version.</span></p>
