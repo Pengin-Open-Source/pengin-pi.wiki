@@ -7,7 +7,7 @@
 ###Install the dependencies
 <div dir="ltr" style="margin-left:0pt;" align="left" id="docs-internal-guid-804bcc95-7fff-bfb3-05de-d1906eb1c333">
 
-(auth)$ pip install -r requirements.txt
+(venv)$ pip install -r requirements.txt
 --
 
 
